@@ -12,7 +12,7 @@ tags: [citisent, ética, diseño]
 image:
   path: /assets/uploads/2013/10/4-d.006.jpg
 ---
-Estos últimos 2 años he estado trabajando en [CitiSent](http://www.citisent.com). A diferencia de mis proyectos anteriores (([Con§tel](http://wiki.ead.pucv.cl/index.php/Con%C2%A7tel,_Red_Abierta_de_Conocimiento_Acad%C3%A9mico) (2003-2006) y [MediaFranca](http://wiki.ead.pucv.cl/index.php/MediaFranca) (2007-2011) )), nacidos en el seno académico y con profundas aspiraciones de construirse, este proyecto es –en realidad– una empresa. El viaje ha sido largo, no exento de complicaciones y desencuentros, pero ha sido una gran experiencia de aprendizaje. En este texto les quiero explicar las cosas que he aprendido y de qué se trata CitiSent.
+Estos últimos 2 años he estado trabajando en [CitiSent](https://web.archive.org/web/20250407230038/http://www.citisent.com). A diferencia de mis proyectos anteriores (([Con§tel](http://wiki.ead.pucv.cl/index.php/Con%C2%A7tel,_Red_Abierta_de_Conocimiento_Acad%C3%A9mico) (2003-2006) y [MediaFranca](http://wiki.ead.pucv.cl/index.php/MediaFranca) (2007-2011) )), nacidos en el seno académico y con profundas aspiraciones de construirse, este proyecto es –en realidad– una empresa. El viaje ha sido largo, no exento de complicaciones y desencuentros, pero ha sido una gran experiencia de aprendizaje. En este texto les quiero explicar las cosas que he aprendido y de qué se trata CitiSent.
 
 ## Academia vs. Construir una Obra
 

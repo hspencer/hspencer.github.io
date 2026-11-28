@@ -19,7 +19,7 @@ tags:
 image:
   path: /assets/pintura/12.jpg
 ---
-Escribo este post porque veo que ya están ocurriendo cosas en este ámbito y hablar de esto ahora deja de ser sólo teoría. Mi amigo [Jorge planteó esta pregunta en políticaestero.tv](http://www.politicastereo.tv/debates.php "Debates de Política Stereo") (una nueva plataforma para la conversación política en Chile), respecto de cómo la política chilena puede recibir al espacio digital y veo con bastante expectación cómo comienza a configurarse una mirada más propositiva y constructiva en torno a la potencia de este medio como soporte para la democracia.
+Escribo este post porque veo que ya están ocurriendo cosas en este ámbito y hablar de esto ahora deja de ser sólo teoría. Mi amigo [Jorge planteó esta pregunta en políticaestero.tv](https://web.archive.org/web/20090403162352/http://www.politicastereo.tv/debates.php "Debates de Política Stereo") (una nueva plataforma para la conversación política en Chile), respecto de cómo la política chilena puede recibir al espacio digital y veo con bastante expectación cómo comienza a configurarse una mirada más propositiva y constructiva en torno a la potencia de este medio como soporte para la democracia.
 
 A continuación me quiero referir a ciertos puntos que considero críticos para abordar el diseño de plataformas de conversación política en la red fortaleciendo el poder de la participación.
 

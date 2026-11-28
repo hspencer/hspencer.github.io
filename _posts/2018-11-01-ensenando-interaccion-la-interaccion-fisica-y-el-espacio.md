@@ -80,7 +80,7 @@ Al estudio comparecen los aspectos científicos y biológicos propios, como las 
 
 El campo teórico se vuelve experiencia y medida personal ante el fenómeno de aparición o desaparición de colores luz o superficies coloreadas. A partir de esta experiencia cada alumno desarrolla un modelo propio de comprensión del _color como experiencia_  
 
-![](/assets/uploads/2018/11/img_20161116_122459_31443973636_o-small-2722-1010x567.jpg) ![](/assets/uploads/2018/11/img_20161104_163001_30872666632_o-small-2725-1-343x610.jpg) ![](/assets/uploads/2018/11/img_20161113_170244_25353446349_o-small-2754-1-1010x567.jpg)
+![](/assets/uploads/2018/11/img_20161116_122459_31443973636_o-small-2722.jpg) ![](/assets/uploads/2018/11/img_20161104_163001_30872666632_o-small-2725-1.jpg) ![](/assets/uploads/2018/11/img_20161113_170244_25353446349_o-small-2754-1.jpg)
 
 #### La interacción en la determinación de la forma física
 

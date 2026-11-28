@@ -1,6 +1,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
     <url>
+      <loc>/2026/luca</loc>
+      <lastmod></lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.5</priority>
+    </url>
+  
+    <url>
       <loc>/2026/connecting-the-dots</loc>
       <lastmod></lastmod>
       <changefreq>monthly</changefreq>

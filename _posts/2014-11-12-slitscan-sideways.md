@@ -41,4 +41,4 @@ left side:
 ![2014116114933_izq](/assets/uploads/2014/11/2014116114933_izq.png)  
 right side:  
 ![2014116114933_der](/assets/uploads/2014/11/2014116114933_der.png)  
-For more information on the topic, check this [Informal Catalogue of Slit-Scan Video Artworks and Research](http://www.flong.com/texts/lists/slit_scan/) created by Golan Levin.
+For more information on the topic, check this [Informal Catalogue of Slit-Scan Video Artworks and Research](https://web.archive.org/web/20200901150739/http://www.flong.com/texts/lists/slit_scan/) created by Golan Levin.

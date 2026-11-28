@@ -22,6 +22,6 @@ Los números primos son los diamantes de los números naturales. Todos los demá
 
 ## Primes Modulator
 
-Este programa fue realizado en processing y permite generar documentos PDF de los espirales (Actualización) Debido a los cambios del lenguaje de [Processing](http://processing.org) en los últimos 10 años, he dejado una versión estable y compatible con la versión actual en un [repositorio de Github](http://www.github.com/hspencer/primes_modulator).
+Este programa fue realizado en processing y permite generar documentos PDF de los espirales (Actualización) Debido a los cambios del lenguaje de [Processing](http://processing.org) en los últimos 10 años, he dejado una versión estable y compatible con la versión actual en un [repositorio de Github](https://github.com/hspencer/primes_modulator).
 
 Hice [una versión HTML de este visualizador](/2007/11/primes-modulator-full/) de números primos con la esperanza de entender los patrones en el caos. Un programa absolutamente inútil, un verdadero *divertimento*.

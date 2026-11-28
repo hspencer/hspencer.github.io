@@ -17,7 +17,7 @@ tags:
 image:
   path: /assets/pintura/05.png
 ---
-[![Imagen Afiche Expo](http://www.ead.pucv.cl/wp-content/archivos/2009/08/dg0003250-260x260.png)](http://www.ead.pucv.cl/wp-content/archivos/2009/08/dg0003250.png "Imagen Afiche Expo - Proyectos de Gráfica Digital 2009")El curso de **Gráfica Digital** busca identificar oportunidades para el diseño de nuevas instancias de interacción a partir de necesidades y escenarios cotidianos. Al finalizar esta etapa, el curso ha diseñado 6 espacios de interacción en la forma de servicios digitales, los cuales serán presentados el día **lunes 17 de Agosto** en la Sala de primer año de Arquitectura.
+[![Imagen Afiche Expo](https://web.archive.org/web/20110831113459id_/http://www.ead.pucv.cl/wp-content/archivos/2009/08/dg0003250-260x260.png)](http://www.ead.pucv.cl/wp-content/archivos/2009/08/dg0003250.png "Imagen Afiche Expo - Proyectos de Gráfica Digital 2009")El curso de **Gráfica Digital** busca identificar oportunidades para el diseño de nuevas instancias de interacción a partir de necesidades y escenarios cotidianos. Al finalizar esta etapa, el curso ha diseñado 6 espacios de interacción en la forma de servicios digitales, los cuales serán presentados el día **lunes 17 de Agosto** en la Sala de primer año de Arquitectura.
 
 Esta presentación será abierta y se extiende la invitación a todos los interesados.
 
@@ -40,4 +40,4 @@ Esta presentación será abierta y se extiende la invitación a todos los intere
   - 6.20 – Término
 
 Cada presentación tendrá una duracción máxima de 15 minutos + 5 minutos para preguntas del público.  
-Para más información de estos proyectos, [ver la documentación en Casiopea](http://ead.pucv.cl/wiki/index.php/Gr%C3%A1fica_Digital_2009).
+Para más información de estos proyectos, [ver la documentación en Casiopea](https://wiki.ead.pucv.cl/Gr%C3%A1fica_Digital_2009).

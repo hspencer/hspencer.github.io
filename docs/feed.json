@@ -1,6 +1,22 @@
 [
 
   {
+    "fecha": "2026-11-28T00:00:00-03:00",
+    "titulo": "Luca",
+    "categorias": ["code"],
+    "etiquetas": ["luca","markdown","wikitext","herramienta","open-source","mediafranca"],
+    "imagen":  
+                  "/assets/uploads/2026/11/luca.png"
+               ,
+    "url": "/2026/luca",
+    "largo": 2060,
+    "contenido":
+      
+        "Un editor de texto Markdown y Wikitext, liviano y personalizable, hecho para el trabajo de todos los días. Ahora con releases firmados."
+      
+  },
+
+  {
     "fecha": "2026-08-18T00:00:00-04:00",
     "titulo": "Connecting the Dots: Building the Path",
     "categorias": ["ideas","research"],
@@ -1334,7 +1350,7 @@
     "categorias": ["code"],
     "etiquetas": ["3d","herramienta","dibujo"],
     "imagen":  
-                  "https://github.com/hspencer/filippo3d/blob/master/data/drawing-chair.png?raw=true"
+                  "/assets/uploads/2026/03/filippo3d-chair.png"
                ,
     "url": "/2006/12/filippo-3d-ver-01/",
     "largo": 4495,
@@ -1369,7 +1385,7 @@
                   "/assets/uploads/2006/07/constel03.png"
                ,
     "url": "/2006/10/constel-sharing-marginalia/",
-    "largo": 25452,
+    "largo": 25495,
     "contenido":
       
         "con§tel: an environment to support creativity through shared marginaliaAbstractThis paper examines the CON§TEL1 prototype, a web-based service that supports collective construction and dialogue within a community. This prototype explores the poetic and the dialectic relationship between reader and author mediated by a web system. This relationship takes place in a social environment2 where interaction design explores different ways of empowering readers —as scholars— by enabling significant collaboration.The scholarly community formalizes its knowledge contributions through conventional text formats, such as academic papers; this standardized mediation works as a bricks for building on the top of others as a concrete manifestation of the interconnectedness of the knowledge, both within specific or multidisciplinary domains. Shared ideas and underlying relationships between texts and authors are formalized through citation and commentary; and by these means, academic papers are inscribed in a textual corpus.Because knowledge is primarily shaped around domains or specific subject matters, we could think of all of its formal mediations as a collective attempt for creating a shared space for fixing memory. As a social construction, it aims for integrity and consistency defining shared pathways and lexicons, common fundaments and also new lines of exploration.With this idea, I will examine other web-based systems that afford human metadata and encourage collaborative knowledge generation. This inquiry is focused in the system’s interaction design as how users are empowered for reflecting and responding over the given, what tools are available for the user’s understanding and what feedback users get as they modify and participate in new constructive ways.Introduction  Nos parece que la condición humana es poéica, vale decir que por ella el hombre vive libremente y sin cesar en la vigilia y coraje de hacer mundo3The above statement, besides warning the reader about the nature of the upcoming text, it holds the vision..."

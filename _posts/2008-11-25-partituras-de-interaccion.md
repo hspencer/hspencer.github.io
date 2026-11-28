@@ -26,7 +26,7 @@ Este lenguaje visual propone((El artículo original no fue publicado en su momen
 Estos archivos corresponden a los primeros insumos que generamos, que posteriormente quedaron deprecados en favor de la herramienta online. También se encuentra disponible una plantilla para Miro (inglés).
 
 * [Plantilla para Omnigraffle](http://wiki.ead.pucv.cl/images/c/c1/Alfa_2.0.stencil.zip)
-* [**Plantilla Omnigraffle 2**](http://www.herbertspencer.net/archivo/interaction-score.gstencil.zip), versión correjida y aumentada (nueva)
+* [**Plantilla Omnigraffle 2**](/assets/uploads/2009/05/interaction-scoregstencil1.zip), versión correjida y aumentada (nueva)
 * [Archivo Illustrator CS3](http://wiki.ead.pucv.cl/images/8/83/Alfa_2.0.ait.zip)
 
 Estos archivos están bajo licencia [Creative Commons Atribución-Licenciar Igual 2.0 Chile](http://creativecommons.org/licenses/by-sa/2.0/cl/ "Licencia del trabajo") desarrollado en la **e[ad] Escuela de Arquitectura y Diseño** por **Katherine Exss** (2007-2008) y **Nicole Dupré** (2008) como proyecto de título de Diseño Gráfico. **Update** : La última versión de las partituras se encuentra en [Github](https://github.com/hspencer/Partituras-de-Interaccion).

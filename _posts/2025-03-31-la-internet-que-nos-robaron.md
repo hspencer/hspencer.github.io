@@ -27,7 +27,7 @@ Internet nació como una red descentralizada financiada por agencias estatales, 
 
 El principio de extremo a extremo ("end-to-end principle"), formulado en los 80 por Saltzer, Reed y Clark, delegaba la inteligencia a los bordes de la red (usuarios, dispositivos, software), manteniendo el núcleo lo más simple posible. Esta arquitectura habilitaba una interoperabilidad sin restricciones y estimulaba la innovación espontánea, libre de permisos. Una verdadera red de pares a escala humana.
 
-Los casos de uso iniciales fueron colaborativos: correo electrónico, transferencia de archivos y acceso remoto a sistemas. Esta red no estaba pensada para el entretenimiento ni para el consumo pasivo: era una infraestructura de conocimiento y colaboración; algo que Illich llamaría verdaderamente convivencial((Ver [La Convivencialidad](https://www.ivanillich.org.mx/convivencial.pdf).)).
+Los casos de uso iniciales fueron colaborativos: correo electrónico, transferencia de archivos y acceso remoto a sistemas. Esta red no estaba pensada para el entretenimiento ni para el consumo pasivo: era una infraestructura de conocimiento y colaboración; algo que Illich llamaría verdaderamente convivencial((Ver [La Convivencialidad](https://web.archive.org/web/20250208041859id_/https://www.ivanillich.org.mx/convivencial.pdf).)).
 
 ### II. La autonomía curatorial: sindicación y desintermediación
 

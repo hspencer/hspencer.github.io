@@ -37,4 +37,4 @@ El código presentado a continuación fue generado para captura en tiempo real e
 #### Referencias
 
 * [Zbig Rybczynski](http://www.zbigvision.com/The4Dim.html "Sitio de Zbig")
-* [Flong](http://www.flong.com/texts/lists/slit_scan/ "catálogo informal de Golan Levin"), en una recopilación completa de **slitscan** (catálogo informal)
+* [Flong](https://web.archive.org/web/20200901150739/http://www.flong.com/texts/lists/slit_scan/ "catálogo informal de Golan Levin"), en una recopilación completa de **slitscan** (catálogo informal)

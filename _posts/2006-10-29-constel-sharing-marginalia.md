@@ -174,5 +174,5 @@ Further research is needed for defining how smaller groups inside a community wo
 
 #### Other Project Links
 
-* [http://www.amereida.ucv.cl](http://www.amereida.ucv.cl/ "canonical texts for the working prototype")
-* [http://www.arquitecturaucv.cl/constel](http://www.arquitecturaucv.cl/constel "functional prototype")
+* [http://www.amereida.ucv.cl](https://web.archive.org/web/20080919075225/http://www.amereida.ucv.cl/ "canonical texts for the working prototype")
+* [https://web.archive.org/web/20080418123138/http://www.arquitecturaucv.cl/constel](https://web.archive.org/web/20080418123138/http://www.arquitecturaucv.cl/constel "functional prototype")

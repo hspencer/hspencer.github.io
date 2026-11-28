@@ -17,7 +17,7 @@ tags:
 image:
   path: /assets/pintura/03.jpg
 ---
-[![Bandada de estorninos](http://www.ead.pucv.cl/wp-content/archivos/2009/10/estorninos.jpg)](http://www.ead.pucv.cl/wp-content/archivos/2009/10/estorninos.jpg "Bandada de estorninos")
+[![Bandada de estorninos](https://web.archive.org/web/20110831183506id_/http://www.ead.pucv.cl/wp-content/archivos/2009/10/estorninos.jpg)](https://web.archive.org/web/20110831183506id_/http://www.ead.pucv.cl/wp-content/archivos/2009/10/estorninos.jpg "Bandada de estorninos")
 
 Nuestra escuela (específicamente el Taller de Investigaciones Gráficas .:TIG:.) ha seguido construyendo y desarrollando distintas aplicaciones y servicios para Internet como la [Wiki Casiopea](http://wiki.ead.pucv.cl/) o la [bitácora de Travesías](http://travesias.ead.pucv.cl/), entre otros.
 

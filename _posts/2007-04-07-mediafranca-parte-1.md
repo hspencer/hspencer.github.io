@@ -16,7 +16,7 @@ tags:
 image:
   path: /assets/uploads/2006/12/mf.png
 ---
-**MediaFranca**((Este proyecto lamentablemente ya no está en línea, pero se puede ver [aquí](https://web.archive.org/web/20100105082332/http://www.herbertspencer.net/thesis/index.php?title=Main_Page#expand). Esta wiki fue la partida para lo que posteriormente se convirió en [Casiopea](http://wiki.ead.pucv.cl) por el sentido de la documentación viva, expuesta y colaborativa de un proyecto.)) es el projecto de investigación que realizo como parte del programa [MDes Interaction Design en CMU](http://www.design.cmu.edu/show_program.php?s=2&t=3). Este projecto consta de dos partes: una tesis escrita y un proyecto de investigación y desarrollo (hasta la fase de prototipo) los cuales he decidio coordinar bajo una sola pregunta. La pregunta que inicia este proyecto que surge de la siguiente paradoja:
+**MediaFranca**((Este proyecto lamentablemente ya no está en línea, pero se puede ver [aquí](https://web.archive.org/web/20100105082332/http://www.herbertspencer.net/thesis/index.php?title=Main_Page#expand). Esta wiki fue la partida para lo que posteriormente se convirió en [Casiopea](http://wiki.ead.pucv.cl) por el sentido de la documentación viva, expuesta y colaborativa de un proyecto.)) es el projecto de investigación que realizo como parte del programa [MDes Interaction Design en CMU](https://web.archive.org/web/20130606114356/http://www.design.cmu.edu/show_program.php?s=2&t=3). Este projecto consta de dos partes: una tesis escrita y un proyecto de investigación y desarrollo (hasta la fase de prototipo) los cuales he decidio coordinar bajo una sola pregunta. La pregunta que inicia este proyecto que surge de la siguiente paradoja:
 
 ### conectividad ≠ colectividad
 

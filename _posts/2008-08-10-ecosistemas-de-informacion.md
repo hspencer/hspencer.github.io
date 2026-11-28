@@ -52,6 +52,6 @@ Estos nuevos esquemas de pensamiento para comprender la tecnología y nuestra re
 
 #### Hay que leer:
 
-* [Information Ecologies: Using Technology With Heart](http://www.amazon.com/Information-Ecologies-Using-Technology-Heart/dp/0262640422/ref=pd_bbs_sr_1?ie=UTF8&s=books&qid=1213301191&sr=8-1) escrito por [Bonnie Nardi](http://darrouzet-nardi.net/bonnie/index.html) y [Vicky O’Day](http://anthro.ucsc.edu/directory/details.php?id=70), ambas investigadoras interesadas en la relación de la tecnología y las personas.
+* [Information Ecologies: Using Technology With Heart](http://www.amazon.com/Information-Ecologies-Using-Technology-Heart/dp/0262640422/ref=pd_bbs_sr_1?ie=UTF8&s=books&qid=1213301191&sr=8-1) escrito por [Bonnie Nardi](http://darrouzet-nardi.net/bonnie/index.html) y [Vicky O’Day](https://web.archive.org/web/20101023054029/http://anthro.ucsc.edu/directory/details.php?id=70), ambas investigadoras interesadas en la relación de la tecnología y las personas.
 * [El blog de Imran Sobh](http://electricinsomnia.com/), amigo y ex-compañero de postgrado en CMU. El hace una brillante síntesis del libro que es el cupable de este post.
 * [¿What are techno-memes, anyway?](http://www.americanscientist.org/bookshelf/pub/what-are-techno-memes-anyway "más acerca de techno-memes")
